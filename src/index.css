@@ -1,0 +1,19 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  @apply bg-cream font-sans text-slate-900 antialiased;
+}
+
+/* range input thumb */
+input[type="range"]::-webkit-slider-thumb {
+  @apply h-5 w-5 cursor-pointer appearance-none rounded-full border-2 border-white bg-accent shadow;
+}
+input[type="range"]::-moz-range-thumb {
+  @apply h-5 w-5 cursor-pointer rounded-full border-2 border-white bg-accent shadow;
+}
